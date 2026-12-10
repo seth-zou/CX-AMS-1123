@@ -133,21 +133,7 @@ function renderLogin(errorMessage = '') {
         </div>
         <div class="login-hero">
           <h1>${esc(t('让每一则警报'))}<br/>${esc(t('都被'))}<em>${esc(t('及时回应'))}</em></h1>
-          <p>${esc(t('全厂区共享警报管理平台。整合 MES、EAP、FDC、SPC、EDC 等子系统与机台的异常警讯，依四要素匹配通知设定，多通道逐级升级，直到异常闭环。'))}</p>
-          <div class="login-points">
-            <div class="login-point">
-              <div class="lp-icon">${icon('filter', 16)}</div>
-              <div><b>${esc(t('四要素精准匹配'))}</b><span>${esc(t('厂别 + 子系统 + 机台 + 警报代码，支援机台群组回退。'))}</span></div>
-            </div>
-            <div class="login-point">
-              <div class="lp-icon">${icon('alarm', 16)}</div>
-              <div><b>${esc(t('层级升级与多通道派发'))}</b><span>${esc(t('Email、短信、语音、IM，未达回应人数自动升级。'))}</span></div>
-            </div>
-            <div class="login-point">
-              <div class="lp-icon">${icon('report', 16)}</div>
-              <div><b>${esc(t('完整履历与报表'))}</b><span>${esc(t('从建立、发送、确认、升级到完成，全程可追溯。'))}</span></div>
-            </div>
-          </div>
+          <p>${esc(t('汇聚全厂异常警报，精准通知、自动升级，让每一次处置都有迹可循。'))}</p>
         </div>
         <div class="login-brand-foot">
           <span><span class="dot"></span>${esc(t('服务正常'))}</span>

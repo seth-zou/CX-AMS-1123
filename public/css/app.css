@@ -540,14 +540,9 @@ body.drawer-open { overflow: hidden; }
 .login-brand-top .brand-name { color: #fff; font-size: 22px; }
 .login-brand-top .brand-sub { color: rgba(255,255,255,.5); }
 .login-hero { margin: 40px 0 24px; max-width: 560px; }
-.login-hero h1 { font-size: 38px; line-height: 1.22; font-weight: 650; letter-spacing: -.5px; }
+.login-hero h1 { font-size: clamp(38px, 3.5vw, 52px); line-height: 1.25; font-weight: 700; letter-spacing: -.5px; text-wrap: balance; }
 .login-hero h1 em { font-style: normal; color: #64c6df; }
-.login-hero p { margin-top: 16px; font-size: 13.5px; line-height: 1.9; color: rgba(255,255,255,.62); max-width: 500px; }
-.login-points { display: grid; gap: 14px; margin-top: 34px; max-width: 520px; }
-.login-point { display: flex; gap: 12px; align-items: flex-start; }
-.login-point .lp-icon { width: 32px; height: 32px; border-radius: 8px; background: rgba(96, 190, 219, .12); border: 1px solid rgba(96,190,219,.18); color: #6fc9e2; display: grid; place-items: center; flex: none; }
-.login-point b { display: block; font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,.88); }
-.login-point span { display: block; margin-top: 3px; font-size: 11.5px; color: rgba(255,255,255,.46); line-height: 1.5; }
+.login-hero p { margin-top: 24px; font-size: 16px; line-height: 1.8; color: rgba(255,255,255,.78); max-width: 440px; text-wrap: pretty; }
 .login-brand-foot { display: flex; align-items: center; gap: 18px; font-size: 10.5px; color: rgba(255,255,255,.36); }
 .login-brand-foot .dot { width: 4px; height: 4px; border-radius: 50%; background: #4cc39a; display: inline-block; margin-right: 5px; }
 .login-panel { background: #f5f8fb; display: flex; align-items: center; justify-content: center; padding: 40px; position: relative; }

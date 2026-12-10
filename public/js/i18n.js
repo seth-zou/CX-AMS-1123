@@ -583,6 +583,7 @@ const EN = {
   '让每一则警报': 'Every alarm,',
   '都被': 'is ',
   '及时回应': 'answered in time',
+  '汇聚全厂异常警报，精准通知、自动升级，让每一次处置都有迹可循。': 'Bring every factory alarm together, notify the right people and escalate automatically, with every response traceable.',
   '全厂区共享警报管理平台。整合 MES、EAP、FDC、SPC、EDC 等子系统与机台的异常警讯，依四要素匹配通知设定，多通道逐级升级，直到异常闭环。': 'A fab-wide shared alarm management platform. It consolidates exception events from MES, EAP, FDC, SPC and EDC, matches notification settings by four keys, and escalates through multiple channels until every alarm is closed.',
   '四要素精准匹配': 'Precise four-key matching',
   '厂别 + 子系统 + 机台 + 警报代码，支援机台群组回退。': 'Factory + subsystem + equipment + alarm code, with equipment-group fallback.',
